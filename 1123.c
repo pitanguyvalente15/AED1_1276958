@@ -2,7 +2,7 @@
 Disciplina  : Algortimo e Estrutura de Dados 2026S2
 Nome        : Clayton Pitanguy Valente
 Linguagem   : C
-Problema    : https://judge.beecrowd.com/pt/problems/view/1466
+Problema    : https://judge.beecrowd.com/pt/problems/view/1123
 Data        : 07/12/2026
 Objetivo    : Achar o menor custo entre duas cidades com estradas de mão única e de mão dupla, usando caminho mínimo.
 Dificuldade : O Dijkstra.
