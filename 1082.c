@@ -2,7 +2,7 @@
 Disciplina  : Algortimo e Estrutura de Dados 2026S2
 Nome        : Clayton Pitanguy Valente
 Linguagem   : C
-Problema    : https://judge.beecrowd.com/pt/problems/view/1466
+Problema    : https://judge.beecrowd.com/pt/problems/view/1082
 Data        : 07/12/2026
 Objetivo    : Com grafo não direcionado com vértices em letras, listar cada componente em ordem alfabética e contar quantos existem.	
 Dificuldade : Usar as strings.
